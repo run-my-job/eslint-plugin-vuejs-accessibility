@@ -1,14 +1,9 @@
 name: Docs
 
-on:
-  workflow_dispatch: {}
-  push:
-    branches:
-      - main
-
+on: push
 jobs:
   docs:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
